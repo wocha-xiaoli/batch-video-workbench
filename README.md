@@ -9,6 +9,19 @@
 
 ## 安装与启用
 
+**方式一：从 GitHub 直接安装**（不需要 npm，也不需要构建）
+
+```bash
+# 把 desktop 换成你在用的 profile 名
+dsh plugin --profile desktop add github:wocha-xiaoli/batch-video-workbench
+```
+
+装完刷新页面，侧栏「全局面板图标」里就会出现「视频工作台」。首次打开会在制作台顶部显示「先配置你自己的 API Key」引导卡。
+
+> 仓库同时打了 `dsh-plugin` / `dsh` / `deepseek-harness` topic，约一天内会被 [dsh.market](https://dsh.market) 收录，之后可以在插件市场里直接搜到。
+
+**方式二：本地开发**
+
 插件已经装进桌面版 profile（`~/.dsh/profiles/desktop`），包以 `link:` 方式指向本目录（本地开发时）：
 
 ```bash
@@ -25,7 +38,7 @@ node tools/build-client.mjs     # 改了 src/client/** 之后必须重新打包
 | 数据目录 | 存在 `../batch-video-workbench/data` 时沿用它，否则 `~/.dsh/data/batch-video-workbench` | 现有作业、词库、导出、缓存都在这里，重装插件不会丢 |
 | Python | `python3`（也可用环境变量 `BVWB_PYTHON`） | 需要 `httpx`、`Pillow`，出片还需要 `ffmpeg` |
 | 复用端口 | `8785` | 该端口上如果是**插件自己**拉起的实例（`/api/health` 的 `public_base` 对得上）就直接复用；如果是你用 `start.sh` 单独开的实例，插件会自己另起一个并在 `/batch-video-workbench/status` 里给出告警——两个进程共用一个 SQLite 数据目录时建议只留一个 |
-| 路由前缀 | `/batch-video-workbench` | `curl http://127.0.0.1:49878/batch-video-workbench/status` 可看后端端口、pid、数据目录 |
+| 路由前缀 | `/batch-video-workbench` | `curl http://<dsh-web>/batch-video-workbench/status` 可看后端端口、pid、数据目录 |
 
 `cordis.patch.yml` 里只写了 `python: python3`，不写死任何绝对路径：数据目录、workspace 都按安装位置和环境变量推导。
 
