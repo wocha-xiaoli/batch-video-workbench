@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video Workbench",
+    "description": "Dual-track script and multi-track studio for talking-head shorts: import a script, review the 15-20 shot storyboard, redo one shot's image or voice, then export a 1080x1920 MP4. Open it from the Video Workbench icon in the sidebar. The plugin runs its own local Python backend, started when the plugin loads, and jobs, lexicons and exports stay on this machine; disabling the plugin stops that backend and hides the panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}

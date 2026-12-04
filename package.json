@@ -1,0 +1,62 @@
+{
+  "name": "batch-video-workbench",
+  "version": "0.3.0",
+  "description": "口播视频智造台：双轨脚本 + 多轨合成的批量短视频工作台，作为 DSH 侧栏面板运行，并可被 Agent 工具驱动。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "tools.js",
+    "lib/client.js",
+    "backend",
+    "scripts",
+    "tools/build-client.mjs",
+    "tools/check-secrets.mjs",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "video",
+    "talking-head",
+    "storyboard",
+    "ffmpeg",
+    "subtitles"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build:client": "node tools/build-client.mjs",
+    "check:secrets": "node tools/check-secrets.mjs",
+    "prepack": "node tools/check-secrets.mjs && node tools/build-client.mjs"
+  }
+}

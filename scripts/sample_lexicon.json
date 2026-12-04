@@ -1,0 +1,101 @@
+{
+  "brand_name": "示例品牌知识库",
+  "version": "1.0.0",
+  "terms": [
+    {
+      "display_term": "模块化塔式结构＋3D UltraSeal 密封",
+      "spoken_term": "模块化塔式结构，加，三D，UltraSeal，密封",
+      "subtitle_policy": "lock_frame",
+      "category": "核心卖点",
+      "aliases": [
+        "模块化塔式结构+3D UltraSeal 密封",
+        "模块化塔式结构＋3DUltraSeal密封"
+      ],
+      "needs_confirm": true,
+      "notes": "完整核心卖点词条，必须整条同帧出现；需确认 UltraSeal 在当前数字人平台发音是否清晰"
+    },
+    {
+      "display_term": "小米 REDMI Book Pro 14 2026",
+      "spoken_term": "小米，红米 Book Pro，十四，二零二六",
+      "subtitle_policy": "lock_frame",
+      "category": "产品型号",
+      "aliases": [
+        "小米REDMIBookPro142026",
+        "小米REDMI Book Pro 14 2026",
+        "小米 REDMI Book Pro 142026"
+      ],
+      "needs_confirm": false,
+      "notes": "展示稿保留规范空格；口播稿用逗号隔开 14 与 2026，防止粘连读成 142 026"
+    },
+    {
+      "display_term": "75D",
+      "spoken_term": "七十五D",
+      "subtitle_policy": "no_split",
+      "category": "数字字母",
+      "aliases": [],
+      "needs_confirm": true,
+      "notes": "按数值读七十五，不可读七五；若平台把字母 D 读偏可改为七十五迪"
+    },
+    {
+      "display_term": "K12",
+      "spoken_term": "K十二",
+      "subtitle_policy": "no_split",
+      "category": "数字字母",
+      "aliases": [
+        "k12"
+      ],
+      "needs_confirm": false,
+      "notes": "教育阶段特指，必须读十二而非一二"
+    },
+    {
+      "display_term": "985",
+      "spoken_term": "九八五",
+      "subtitle_policy": "no_split",
+      "category": "数字代号",
+      "aliases": [],
+      "needs_confirm": false,
+      "notes": "院校代号逐位读，严禁读成九百八十五"
+    },
+    {
+      "display_term": "麦角硫因",
+      "spoken_term": "麦角硫因",
+      "subtitle_policy": "no_split",
+      "category": "专业成分",
+      "aliases": [],
+      "needs_confirm": false,
+      "notes": "生僻成分专词，词内不可拆行或插入停顿，防止读成 麦角硫 因"
+    },
+    {
+      "display_term": "mIU/mL",
+      "spoken_term": "毫国际单位，每毫升",
+      "subtitle_policy": "no_split",
+      "category": "复合单位",
+      "aliases": [
+        "mIU/ml",
+        "miu/ml"
+      ],
+      "needs_confirm": false,
+      "notes": "复合单位展开为自然中文并加逗号换气"
+    },
+    {
+      "display_term": "L-肉碱",
+      "spoken_term": "左旋肉碱",
+      "subtitle_policy": "no_split",
+      "category": "符号词条",
+      "aliases": [
+        "L- 肉碱"
+      ],
+      "needs_confirm": true,
+      "notes": "物理删除短横线；需确认品牌口径读 左旋肉碱 还是 L 肉碱"
+    },
+    {
+      "display_term": "L-麦角硫因",
+      "spoken_term": "左旋麦角硫因",
+      "subtitle_policy": "no_split",
+      "category": "符号词条",
+      "aliases": [],
+      "needs_confirm": true,
+      "notes": "物理删除短横线，避免引擎不稳定乱读连字符"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="bvwb-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="bvwb-audio" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- storyboard column: three 9:16 frames, the middle one selected -->
+  <rect x="52" y="112" width="56" height="100" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="120" width="40" height="84" rx="6" fill="url(#bvwb-frame)" opacity="0.55"/>
+
+  <rect x="124" y="100" width="60" height="112" rx="11" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="132" y="108" width="44" height="96" rx="7" fill="url(#bvwb-frame)"/>
+  <circle cx="154" cy="156" r="13" fill="#ffffff" fill-opacity="0.92"/>
+  <path d="M150.5 149.5 L161 156 L150.5 162.5 Z" fill="#2563eb"/>
+
+  <rect x="200" y="112" width="56" height="100" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="208" y="120" width="40" height="84" rx="6" fill="url(#bvwb-frame)" opacity="0.55"/>
+
+  <!-- timeline panel -->
+  <rect x="292" y="64" width="316" height="172" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="308" y="80" width="284" height="10" rx="5" fill="#f1f5f9"/>
+
+  <!-- voice track -->
+  <rect x="308" y="106" width="284" height="20" rx="6" fill="url(#bvwb-audio)" opacity="0.9"/>
+  <g fill="#ffffff" fill-opacity="0.65">
+    <rect x="318" y="112" width="3" height="8" rx="1.5"/>
+    <rect x="327" y="110" width="3" height="12" rx="1.5"/>
+    <rect x="336" y="113" width="3" height="6" rx="1.5"/>
+    <rect x="345" y="109" width="3" height="14" rx="1.5"/>
+    <rect x="354" y="112" width="3" height="8" rx="1.5"/>
+    <rect x="363" y="110" width="3" height="12" rx="1.5"/>
+    <rect x="372" y="113" width="3" height="6" rx="1.5"/>
+    <rect x="381" y="109" width="3" height="14" rx="1.5"/>
+    <rect x="390" y="112" width="3" height="8" rx="1.5"/>
+    <rect x="399" y="110" width="3" height="12" rx="1.5"/>
+    <rect x="408" y="113" width="3" height="6" rx="1.5"/>
+    <rect x="417" y="109" width="3" height="14" rx="1.5"/>
+    <rect x="426" y="112" width="3" height="8" rx="1.5"/>
+    <rect x="435" y="110" width="3" height="12" rx="1.5"/>
+  </g>
+
+  <!-- shot track -->
+  <rect x="308" y="140" width="86" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="400" y="140" width="64" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="470" y="140" width="58" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="534" y="140" width="58" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+
+  <!-- b-roll track -->
+  <rect x="308" y="184" width="70" height="16" rx="5" fill="#e2e8f0"/>
+  <rect x="386" y="184" width="52" height="16" rx="5" fill="#e2e8f0"/>
+  <rect x="446" y="184" width="86" height="16" rx="5" fill="#e2e8f0"/>
+  <rect x="540" y="184" width="52" height="16" rx="5" fill="#e2e8f0"/>
+
+  <!-- playhead -->
+  <path d="M432 66 L444 66 L438 82 Z" fill="#2563eb"/>
+  <rect x="436" y="70" width="2.4" height="130" rx="1.2" fill="#2563eb"/>
+</svg>

@@ -1,0 +1,8 @@
+# 口播视频智造台：宿主半区（Host half）负责拉起并托管 Python 后端，
+# 再把 /batch-video-workbench 前缀反向代理到该后端；浏览器半区通过
+# main / sidebar.panellist 槽位打开工作台页面。
+- insert:
+    - id: batch-video-workbench
+      name: batch-video-workbench
+      config:
+        python: python3
